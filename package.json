@@ -47,7 +47,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "file-type": "^21.3.0"
+    "file-type": "^21.3.2"
   },
   "devDependencies": {
     "@file-type/cfbf": "^0.2.2",
