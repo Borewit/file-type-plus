@@ -61,7 +61,7 @@
     "mocha": "^11.7.5",
     "strtok3": "^10.3.4",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.2"
   },
   "repository": "github:Borewit/file-type-plus",
   "packageManager": "yarn@4.9.2"
