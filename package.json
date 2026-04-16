@@ -51,7 +51,7 @@
   },
   "devDependencies": {
     "@file-type/cfbf": "^0.2.2",
-    "@file-type/pdf": "^0.2.0",
+    "@file-type/pdf": "^0.3.0",
     "@file-type/xml": "^1.1.0",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
