@@ -49,7 +49,7 @@ __metadata:
   dependencies:
     "@file-type/cfbf": "npm:^0.2.2"
     "@file-type/pdf": "npm:^0.2.0"
-    "@file-type/xml": "npm:^1.1.0"
+    "@file-type/xml": "npm:^1.1.1"
     "@types/chai": "npm:^5.2.3"
     "@types/mocha": "npm:^10.0.10"
     "@types/node": "npm:^25.2.3"
@@ -63,13 +63,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@file-type/xml@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@file-type/xml@npm:1.1.0"
+"@file-type/xml@npm:^1.1.1":
+  version: 1.1.1
+  resolution: "@file-type/xml@npm:1.1.1"
   dependencies:
-    sax: "npm:^1.4.4"
-    strtok3: "npm:^10.3.4"
-  checksum: 10c0/81f354eef60c64b1536898d5c0c824096f7a5601fbf1208934dc70139526c522a75c8d587230812ce34c874dfdb902b3f70395299200ec5683bd7ed6fa6c98a3
+    sax: "npm:^1.6.0"
+    strtok3: "npm:^10.3.5"
+  checksum: 10c0/deda6db00c1ac76b12e3e8de750daa27f69b7d79199bd57fe9034bce8973ce47d1f877d56867e8f167403c680de003167fc140184db520fa59c4105ea2cdcd74
   languageName: node
   linkType: hard
 
@@ -1013,6 +1013,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sax@npm:^1.6.0":
+  version: 1.6.0
+  resolution: "sax@npm:1.6.0"
+  checksum: 10c0/e5593f4a91eb25761a688c4d96902e4e95a0dd6017bc65146b6f21236e3d715cf893333b76bc758923c9574c2fb5a7a76c3a81e96ea15432f2624f906c027c1e
+  languageName: node
+  linkType: hard
+
 "serialize-javascript@npm:^6.0.2":
   version: 6.0.2
   resolution: "serialize-javascript@npm:6.0.2"
@@ -1105,6 +1112,15 @@ __metadata:
   dependencies:
     "@tokenizer/token": "npm:^0.3.0"
   checksum: 10c0/277ab69e417f4545e364ffaf9d560c991f531045dbace32d77b5c822cccd76a608b782785a2c60595274288d4d32dced184a5c21dc20348791da697127dc69a8
+  languageName: node
+  linkType: hard
+
+"strtok3@npm:^10.3.5":
+  version: 10.3.5
+  resolution: "strtok3@npm:10.3.5"
+  dependencies:
+    "@tokenizer/token": "npm:^0.3.0"
+  checksum: 10c0/8d2477b239054c9f1f5b14a65d531147ca158ab9887fdc2d0938e77b7ec8891fb683b58254c7643afd5d98a421a59207534d491762b111f58c795071ecbe9fd1
   languageName: node
   linkType: hard
 
